@@ -4,7 +4,7 @@
 		"formatjson5@0.2.6",
 		"treefmt@2.6.0",
 		"go@1.27.4",
-		"golangci-lint@2.15.0",
+		"golangci-lint@2.16.0",
 		"biome@2.6.8",
 		"taplo@0.10.0",
 		"yamlfmt@0.21.0",
